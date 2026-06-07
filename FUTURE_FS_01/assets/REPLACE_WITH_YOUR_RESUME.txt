@@ -1,6 +1,0 @@
-VUYYURU RAJIV KUMAR REDDY
-Email: rajivkumarreddyv@gmail.com
-GitHub: https://github.com/rajivkumarreddy0
-LinkedIn: https://www.linkedin.com/in/rajiv-kumar-reddy-vuyyuru-842b3236b/
-
-This is a placeholder. Replace this file with your actual resume PDF named `resume.pdf` and place it in this `assets/` folder to enable the Download CV button.
