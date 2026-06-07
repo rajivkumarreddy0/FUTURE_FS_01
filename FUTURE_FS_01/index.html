@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of VUYYURU RAJIV KUMAR REDDY — Full Stack Web Developer. Specializing in modern web technologies, C, and AI & ML." />
+  <meta name="keywords" content="VUYYURU RAJIV KUMAR REDDY, full stack developer, C, AI, machine learning, React, Node.js" />
+  <meta name="author" content="VUYYURU RAJIV KUMAR REDDY" />
+  <meta property="og:title" content="VUYYURU RAJIV KUMAR REDDY | Full Stack Developer" />
+  <meta property="og:description" content="Full Stack Web Developer Portfolio" />
+  <meta property="og:type" content="website" />
+  <title>VUYYURU RAJIV KUMAR REDDY | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── NOISE OVERLAY ─── -->
+  <div class="noise"></div>
+
+  <!-- ─── CURSOR ─── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">{</span>
+      <span class="logo-name">YN</span>
+      <span class="logo-bracket">}</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-label reveal">// full stack developer</p>
+        <h1 class="hero-title reveal">
+          <span class="line">Hello,</span>
+          <span class="line accent">I'm</span>
+          <span class="line hero-name"><span class="first-name">VUYYURU</span> RAJIV <span class="surname">KUMAR REDDY</span></span>
+        </h1>
+        <p class="hero-sub reveal">I build end-to-end digital experiences — from pixel-perfect interfaces to robust backend systems.</p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-frame-name">VUYYURU RAJIV KUMAR REDDY</div>
+        <div class="hero-frame">
+          <div class="hero-frame-tag">VUYYURU RAJIV</div>
+          <div class="hero-frame-inner">
+            <div class="hero-photo"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / about</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">Hi, I'm VUYYURU RAJIV KUMAR REDDY, a passionate Full Stack Developer with a strong foundation in both frontend and backend technologies. I enjoy building web solutions that are not just functional, but meaningful.</p>
+          <p>I specialize in working with C, C++, Python, and SQL, complemented by hands-on experience with modern developer tools like Git and Postman. My approach to development is always user-first — clean, efficient, and built to last.</p>
+          <p>Currently interning at Future Interns as a Full Stack Web Development intern, sharpening real-world development skills and building industry-ready projects.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Projects Built</span></div>
+            <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Technologies</span></div>
+            <div class="stat"><span class="stat-num">1</span><span class="stat-label">Internship</span></div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-inner">
+            <div class="card-avatar">
+              <div class="avatar-placeholder">
+                <span>YN</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <p class="card-name">VUYYURU RAJIV KUMAR REDDY</p>
+              <p class="card-role">Full Stack Developer</p>
+              <a href="assets/REPLACE_WITH_YOUR_RESUME.txt" download class="btn btn-sm">Download CV</a>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/rajivkumarreddy0" target="_blank" class="social-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.38 7.86 10.9.57.1.78-.25.78-.55v-1.93C5.73 21 5.02 18.85 5.02 18.85c-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 2.87-.39c.97.01 1.95.13 2.87.39 2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14v3.18c0 .31.21.66.79.55C20.22 21.37 23.5 17.08 23.5 12 23.5 5.73 18.27.5 12 .5z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/rajiv-kumar-reddy-vuyyuru-842b3236b/" target="_blank" class="social-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.25 2.36 4.25 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM3.56 20.45h3.55V9H3.56v11.45z"/></svg>
+              </a>
+              <a href="mailto:rajivkumarreddyv@gmail.com" class="social-link" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / skills</span>
+        <h2 class="section-title">Tech Stack</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-icon">◈</span> Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-level="90">
+              <span class="skill-name">HTML5 / CSS3</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-item" data-level="85">
+              <span class="skill-name">JavaScript (ES6+)</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <span class="skill-name">React.js</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">Next.js</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-icon">◈</span> Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-level="80">
+              <span class="skill-name">Node.js</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <span class="skill-name">Express.js</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <span class="skill-name">Python / Flask</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">REST APIs</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-icon">◈</span> Database & Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-level="75">
+              <span class="skill-name">MongoDB</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">MySQL</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <span class="skill-name">Git / GitHub</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <span class="skill-name">Docker</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-icon">◈</span> Other</h3>
+          <div class="skill-list">
+            <div class="skill-item" data-level="75">
+              <span class="skill-name">C</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span class="skill-name">AI &amp; ML</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-tags">
+        <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+        <span class="tag">Express</span><span class="tag">Next.js</span><span class="tag">MySQL</span>
+        <span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Git</span>
+        <span class="tag">REST API</span><span class="tag">Tailwind CSS</span><span class="tag">VS Code</span>
+        <span class="tag">C</span><span class="tag">AI &amp; ML</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / projects</span>
+        <h2 class="section-title">My Work</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card featured">
+          <div class="project-img">
+            <div class="project-placeholder p1">
+              <span class="proj-icon">◈</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-num">01</span>
+              <span class="project-tag">College Project</span>
+            </div>
+            <h3 class="project-title">Full Stack Project in College</h3>
+            <p class="project-desc">A full stack college project built with modern web technologies, demonstrating frontend and backend integration, database management, and responsive design.</p>
+            <div class="project-stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">Live Demo →</a>
+              <a href="https://github.com/rajivkumarreddy0/Full-stack" target="_blank" class="proj-link proj-gh">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img">
+            <div class="project-placeholder p2">
+              <span class="proj-icon">⬡</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-num">02</span>
+              <span class="project-tag">React</span>
+            </div>
+            <h3 class="project-title">Mini CRM System</h3>
+            <p class="project-desc">A client lead management application with CRUD operations, status tracking, notes, and admin authentication. Built with React and Node.js.</p>
+            <div class="project-stack">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">Live Demo →</a>
+              <a href="https://github.com/rajivkumarreddy0/FUTURE_FS_02" target="_blank" class="proj-link proj-gh">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img">
+            <div class="project-placeholder p3">
+              <span class="proj-icon">◆</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-num">03</span>
+              <span class="project-tag">SMART AI HACKATHON IIT MADRAS 2026</span>
+            </div>
+            <h3 class="project-title">Hackathon Solution — Smart Campus</h3>
+            <p class="project-desc">Developed a smart campus coordination app during SMART AI HACKATHON IIT MADRAS 2026, with real-time collaboration, event tracking, and AI-driven resource suggestions.</p>
+            <div class="project-stack">
+              <span>React</span><span>Firebase</span><span>AI</span><span>Node.js</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">Project Showcase →</a>
+              <a href="https://github.com/rajivkumarreddy0" target="_blank" class="proj-link proj-gh">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RESUME ─── -->
+  <section class="resume section" id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / resume</span>
+        <h2 class="section-title">Experience & Education</h2>
+      </div>
+      <div class="resume-grid">
+        <div class="timeline">
+          <h3 class="timeline-title">Experience</h3>
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-date">2025 – Present</span>
+              <h4>Full Stack Web Development Intern</h4>
+              <p class="tl-company">Future Interns</p>
+              <p>Building real-world full stack projects including portfolio sites, CRM systems, and business websites. Self-directed, project-based learning.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-date">2024</span>
+              <h4>Freelance Web Developer</h4>
+              <p class="tl-company">Self-employed</p>
+              <p>Designed and developed landing pages and small business websites for local clients.</p>
+            </div>
+          </div>
+        </div>
+        <div class="timeline">
+          <h3 class="timeline-title">Education</h3>
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-date">2024 – 2028</span>
+              <h4>B.Tech – CS &amp; IT</h4>
+              <p class="tl-company">KL University</p>
+              <p>Focused on software development, data structures, DBMS, web applications, and AI/ML fundamentals.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-date">2022 – 2024</span>
+              <h4>Class 12 – MPC</h4>
+              <p class="tl-company">Sri Viswasanthi</p>
+              <p>Completed Higher Secondary with Mathematics, Physics, and Chemistry.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-cta">
+        <a href="resume.pdf" download class="btn btn-primary">Download Full Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / contact</span>
+        <h2 class="section-title">Let's Talk</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-lead">Have a project in mind? Looking to hire? Or just want to say hello?</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="ci-icon">✉</span>
+              <div>
+                <span class="ci-label">Email</span>
+                <a href="mailto:rajivkumarreddyv@gmail.com" class="ci-val">rajivkumarreddyv@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">⌗</span>
+              <div>
+                <span class="ci-label">GitHub</span>
+                <a href="https://github.com/rajivkumarreddy0" target="_blank" class="ci-val">github.com/rajivkumarreddy0</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">in</span>
+              <div>
+                <span class="ci-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/rajiv-kumar-reddy-vuyyuru-842b3236b/" target="_blank" class="ci-val">linkedin.com/in/rajiv-kumar-reddy-vuyyuru-842b3236b</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="rajivkumarreddyv@gmail.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" hidden>Sending...</span>
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">© 2026 VUYYURU RAJIV KUMAR REDDY. Built with ♥ for Future Interns.</p>
+        <div class="footer-links">
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
